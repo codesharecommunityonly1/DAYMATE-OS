@@ -202,3 +202,13 @@ Before release:
 - approve verified boot / Secure Boot strategy;
 - approve license manifest;
 - approve final ISO claims only after testing.
+
+## 12. Implementation-era register (2026-11-27)
+
+This Phase 0 register is preserved unchanged. The current implementation-era
+dependency and licence register is
+`DAYMATE OS_code/documentation/DEPENDENCY_AND_LICENSE_REPORT.md`; it records the
+toolchains actually used by the offline verifiers, the frozen AOSP baseline,
+the authorised `build-your-own-x` reference commit, and the excluded Google
+Play/GMS components. No APK, firmware, speech model, signing key or proprietary
+package was added to the project.

@@ -10,6 +10,7 @@
 /build/
 /dist/
 /target/
+**/target/
 *.apk
 *.aab
 *.dex
@@ -79,6 +80,18 @@ id_ecdsa*
 /documentation/.redaction_backups/
 /backup/
 /backups/
+
+# Local Windows self-test link artifacts and Kotlin compiler output
+/DAYMATE OS_code/tools/.daymate_build/
+/DAYMATE OS_code/tools/.kotlin_build/
+/DAYMATE OS_code/tools/.daymate_kotlin_build/
+/DAYMATE OS_code/tools/.daymate_architecture_build/
+/DAYMATE OS_code/tools/.daymate_system_build/
+/DAYMATE OS_code/daymate/core-kotlin/build/
+/DAYMATE OS_code/daymate/core/build/
+
+# Authorized external reference checkout; not vendored DAYMATE code
+/DAYMATE OS_code/references/build-your-own-x/
 
 # Logs, caches and temporary files
 *.log

@@ -1,0 +1,11 @@
+[package]
+name = "daymate-core"
+version = "0.1.0"
+edition = "2021"
+description = "Typed action contracts, policy evaluation, configuration and audit primitives for DAYMATE OS"
+
+[dependencies]
+
+[[bin]]
+name = "daymate_core_selftest"
+path = "src/bin/selftest.rs"
